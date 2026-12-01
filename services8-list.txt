@@ -1,7 +1,8 @@
-i27helpdesk-ui   3000
-authentication   8080
-comment seevice 
-ticket service 
-gateway          8081
-attachment 
-modifies now
+# the below list are all the applications we need to deploy as part of our helpdesk
+
+i27helpdesk-ui       3000   nextjs
+authentication       8080   java
+gateway service      8081   node
+ticket service       8082   java 
+comment service      8083   python
+notification service 8084   python 
