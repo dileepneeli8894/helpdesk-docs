@@ -1,0 +1,6 @@
+i27helpdesk-ui
+authentication
+comment seevice 
+ticket service 
+gateway
+attachment 
