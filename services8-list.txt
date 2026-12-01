@@ -1,6 +1,6 @@
-i27helpdesk-ui
-authentication
+i27helpdesk-ui   3000
+authentication   8080
 comment seevice 
 ticket service 
-gateway
+gateway          8081
 attachment 
